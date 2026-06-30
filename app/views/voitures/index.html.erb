@@ -1,0 +1,8 @@
+<h1>Liste des voitures</h1>
+<ul>
+  <% @voitures.each do |voiture| %>
+    <li>
+      <%= link_to "#{voiture.marque} #{voiture.modele} (#{voiture.annee})", voiture %>
+    </li>
+  <% end %>
+</ul>
